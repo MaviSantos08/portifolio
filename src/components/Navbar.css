@@ -1,0 +1,30 @@
+.navbar-m {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 10%;
+  background: rgba(10, 5, 16, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo-m {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo-m span { color: var(--accent-maria); }
+
+.links-m a {
+  color: white;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.links-m a:hover { color: var(--accent-maria); }

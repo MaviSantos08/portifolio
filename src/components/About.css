@@ -1,0 +1,66 @@
+.about-m {
+  padding: 100px 10%;
+  background: rgba(168, 85, 247, 0.02);
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.subtitle {
+  color: var(--accent-maria);
+  font-size: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-text h2 {
+  font-size: 2.8rem;
+  margin: 15px 0;
+}
+
+.purple { color: var(--accent-maria); }
+
+.about-text p {
+  color: rgba(245, 243, 255, 0.7);
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.skill-box {
+  background: #120a1f;
+  border: 1px solid var(--border);
+  padding: 15px 25px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.skill-box:hover {
+  border-color: var(--accent-maria);
+  background: rgba(168, 85, 247, 0.1);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent-maria);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent-maria);
+}
+
+@media (max-width: 850px) {
+  .about-container { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,24 @@
+.gal-m { padding: 100px 10%; }
+
+.title-section { font-size: 2.5rem; margin-bottom: 50px; }
+.title-section span { color: var(--accent-maria); }
+
+.grid-m {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.card-m {
+  background: var(--glass);
+  border: 1px solid var(--border);
+  padding: 40px;
+  border-radius: 20px;
+  position: relative;
+  transition: 0.4s;
+}
+
+.card-m:hover {
+  border-color: var(--accent-maria);
+  transform: translateY(-5px);
+}

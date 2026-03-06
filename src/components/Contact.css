@@ -1,0 +1,84 @@
+.contact-m {
+  padding: 100px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box-m {
+  background: #120a1f;
+  border: 1px solid var(--border);
+  padding: 80px 40px;
+  border-radius: 40px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+.section-label-m {
+  color: var(--accent-maria);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.contact-box-m h2 {
+  font-size: 3rem;
+  margin: 25px 0;
+  line-height: 1.2;
+}
+
+.contact-box-m p {
+  color: rgba(245, 243, 255, 0.6);
+  max-width: 500px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.contact-actions-m {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.btn-copy-m {
+  background: var(--accent-maria);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.btn-copy-m:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(168, 85, 247, 0.2);
+}
+
+.social-grid-m {
+  display: flex;
+  gap: 20px;
+}
+
+.social-link-m {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 8px 15px;
+  border-bottom: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.social-link-m:hover {
+  color: var(--accent-maria);
+  border-bottom-color: var(--accent-maria);
+}
+
+.direct-email-m {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: rgba(245, 243, 255, 0.4);
+}

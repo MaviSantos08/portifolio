@@ -1,0 +1,25 @@
+:root {
+  --bg-maria: #0a0510;
+  --accent-maria: #a855f7; /* Roxo principal */
+  --secondary-maria: #6366f1;
+  --text-main: #f5f3ff;
+  --glass: rgba(168, 85, 247, 0.05);
+  --border: rgba(168, 85, 247, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-maria);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
